@@ -8,16 +8,29 @@ const config = {
   width: 480,
   height: 640,
   parent: 'game-container',
+  
+  // ADD THIS SCALE CONFIGURATION
+  scale: {
+    mode: Phaser.Scale.FIT,
+    autoCenter: Phaser.Scale.CENTER_BOTH
+  },
+
   pixelArt: true,
   physics: {
     default: 'arcade',
     arcade: {
       gravity: { y: 0 },
-      // Set this to true temporarily if you ever need to visually debug
-      // hitboxes again -- it draws green outlines over every physics body.
       debug: false
     }
   },
+  scene: [
+    BootScene,
+    MenuScene,
+    GameScene,
+    PauseScene,
+    GameOverScene
+  ]
+};
   scene: [
     BootScene,
     MenuScene,
