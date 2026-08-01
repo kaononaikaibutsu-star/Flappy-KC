@@ -31,14 +31,6 @@ const config = {
     GameOverScene
   ]
 };
-  scene: [
-    BootScene,
-    MenuScene,
-    GameScene,
-    PauseScene,
-    GameOverScene
-  ]
-};
 
 window.addEventListener('load', () => {
   new Phaser.Game(config);
