@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy KC</title>
+
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Phaser 3 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
+
+  <!-- Auto-fallback loader script to fix 404 casing issues -->
+  <script>
+    function loadScript(pathLower, pathUpper) {
+      document.write('<script src="' + pathLower + '" onerror="this.onerror=null;this.src=\'' + pathUpper + '\';"><\/script>');
+    }
+  </script>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Managers -->
+  <script>
+    loadScript('managers/SaveManager.js', 'Managers/SaveManager.js');
+    loadScript('managers/ScoreManager.js', 'Managers/ScoreManager.js');
+    loadScript('managers/DifficultyManager.js', 'Managers/DifficultyManager.js');
+  </script>
+
+  <!-- Utils -->
+  <script>
+    loadScript('utils/AlphaBounds.js', 'Utils/AlphaBounds.js');
+  </script>
+
+  <!-- Objects -->
+  <script>
+    loadScript('objects/UIButton.js', 'Objects/UIButton.js');
+    loadScript('objects/Player.js', 'Objects/Player.js');
+    loadScript('objects/ShotgunPair.js', 'Objects/ShotgunPair.js');
+    loadScript('objects/Bullet.js', 'Objects/Bullet.js');
+    loadScript('objects/Explosion.js', 'Objects/Explosion.js');
+    loadScript('objects/Blood.js', 'Objects/Blood.js');
+  </script>
+
+  <!-- Scenes -->
+  <script>
+    loadScript('scenes/BootScene.js', 'Scenes/BootScene.js');
+    loadScript('scenes/MenuScene.js', 'Scenes/MenuScene.js');
+    loadScript('scenes/GameScene.js', 'Scenes/GameScene.js');
+    loadScript('scenes/PauseScene.js', 'Scenes/PauseScene.js');
+    loadScript('scenes/GameOverScene.js', 'Scenes/GameOverScene.js');
+  </script>
+
+  <!-- Entry Point -->
+  <script src="main.js"></script>
+</body>
+</html>
