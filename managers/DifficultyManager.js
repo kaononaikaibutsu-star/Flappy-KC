@@ -5,25 +5,25 @@
 class DifficultyManager {
   static SETTINGS = {
     easy: {
-      gravity: 750,
-      flapForce: -310,
-      pipeSpeed: -150,
-      spawnInterval: 1900,
-      gapSize: 175
+      gravity: 650,
+      flapForce: -300,
+      pipeSpeed: -120,
+      spawnInterval: 2200,
+      gapSize: 210
     },
     normal: {
-      gravity: 900,
-      flapForce: -330,
-      pipeSpeed: -180,
-      spawnInterval: 1600,
-      gapSize: 150
+      gravity: 780,
+      flapForce: -320,
+      pipeSpeed: -150,
+      spawnInterval: 1900,
+      gapSize: 180
     },
     hard: {
-      gravity: 1100,
-      flapForce: -360,
-      pipeSpeed: -220,
-      spawnInterval: 1300,
-      gapSize: 130
+      gravity: 950,
+      flapForce: -345,
+      pipeSpeed: -185,
+      spawnInterval: 1600,
+      gapSize: 155
     }
   };
 
